@@ -38,3 +38,38 @@ Continues below if a is not equal to b
 Continues below if a is less than b
 ### cbg a:INT b:INT 
 Continues below if a is greater than b
+# io
+### out a:ANY
+outputs a to terminal
+### input a:LOCATION
+pulls a key event and stores it to a variable or storage location
+# table
+### pack out:LOCATION …:ANY
+packs inputed values together and outputs to a variable or storage location
+### item tab:LOCATION a:INDEX out:LOCATION
+gets a item from a table and puts stores it a variable or storage location
+### pop tab:LOCATION out:LOCATION
+removes the topmost element from the table and stores it to a variable or storage location
+# string (broken)
+### concat a:ANY b:ANY out:LOCATION
+this command is broken so I advise not using it,
+concats two values together and outputs to a variable or storage location
+# EXTRAS
+## fs
+### open a:STRING b:STRING
+opens a file with mode b
+### close
+closes current file
+### read a:LOCATION
+reads next line and outputs to a variable or storage location
+### write a:ANY
+writes a value to the currently open file
+### readAll a:LOCATION
+reads the entire file and outputs to a variable or storage location
+## graphics/requires CraftOS-PC
+### pixel x:INT y:INT color:INT
+sets a pixel at location x,y to color 
+### graphicsMode on:BOOLEAN
+turns graphics mode on or off
+### setColor index:INT r:INT g:INT b:INT
+sets a color palette color
